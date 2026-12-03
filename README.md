@@ -3,7 +3,6 @@
 [![Bounty](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203)
 [![Rank](https://make.fun/badge/news-image-20261203/helloESA/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203)
 [![Reward](https://make.fun/badge/news-image-20261203/helloESA/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203)
-[![Score](https://make.fun/badge/news-image-20261203/helloESA/news-image-20261203/score.svg)](https://make.fun/bounty/news-image-20261203)
 
 Entry for the make.fun bounty [Sum up 3 December's world news in one image](https://make.fun/bounty/news-image-20261203) — a newspaper front page summing up Thursday 3 December 2026 in a single 1024×1024 image: **59 sourced stories across 10 regions**, with three lead stories (Kim Jong Un wraps up his first North Korean state visit to China, India's Lok Sabha votes an 850-seat parliament, and the M7.5 Aleutian quake with its tsunami warning), a by-region bar chart, a markets panel, and a dense numbered list of every story. Every story happened or was first reported on 3 December 2026 — items from 1–2 December were deliberately excluded.
 
